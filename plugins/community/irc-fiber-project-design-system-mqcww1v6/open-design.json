@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "irc-fiber-project-design-system-mqcww1v6",
+  "title": "IRC FIBER — PROJECT Design System",
+  "version": "0.1.0",
+  "description": "--- name: IRC FIBER — PROJECT Design System description: Design-system package for IRC Fiber, a self-hosted open-source IRC bouncer + web client with IRCCloud-compatible dark UI, monospace message typography, and compact",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

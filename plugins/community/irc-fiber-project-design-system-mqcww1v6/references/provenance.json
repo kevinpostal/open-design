@@ -1,0 +1,26 @@
+{
+  "candidateId": "77ac3034-b7b8-4634-aec5-bf1a73204392",
+  "projectId": "ds-irc-fiber-project-design-system",
+  "runId": "a7c08e6d-f325-4b23-8f43-683fc16786af",
+  "conversationId": "024d2e82-373b-44cc-931c-ec6248c26843",
+  "provenance": {
+    "summary": "Detected from SKILL.md, README.md after a successful run.",
+    "detectedAt": 1781388698439
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 7577,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6677,
+      "copied": true
+    }
+  ]
+}
